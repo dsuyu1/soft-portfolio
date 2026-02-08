@@ -11,6 +11,7 @@
     "core-js": "^3.6.4",
     "vue": "^2.6.11",
     "vue-carousel": "^0.18.0",
+    "vue-router": "3",
     "vue-styled-components": "^1.5.1"
   },
   "devDependencies": {

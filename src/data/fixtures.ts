@@ -5,6 +5,41 @@ export default {
     description: ["Engineering large scale software by day.", "Launching boutique products by night."],
     cta: "Browse Products",
   },
+  navigation: [
+    { name: "Blog", route: "/blog", icon: "fas fa-pen" },
+    { name: "Projects", route: "/projects", icon: "fas fa-code" },
+    { name: "Other", route: "/other", icon: "fas fa-ellipsis-h" },
+  ],
+  aboutMe: {
+    heading: "About Me",
+    text: "Software engineer with a passion for building thoughtful products. By day, I work on large-scale systems at Cash App. By night, I experiment with side projects and write about what I learn.",
+    otherLinkText: "Learn more about me",
+  },
+  blogPosts: {
+    featured: [
+      {
+        title: "Building Scalable Systems",
+        date: "2025-12-15",
+        summary: "Lessons learned from scaling backend services at Cash App, from handling millions of transactions to designing resilient architectures.",
+        tags: ["Engineering", "Backend"],
+        url: "/blog/building-scalable-systems"
+      },
+      {
+        title: "Side Projects as a Creative Outlet",
+        date: "2025-11-02",
+        summary: "Why I build side projects, how they keep me sharp, and what I've learned from shipping products outside of work.",
+        tags: ["Personal", "Projects"],
+        url: "/blog/side-projects-creative-outlet"
+      },
+      {
+        title: "The Neumorphic Design Trend",
+        date: "2025-09-20",
+        summary: "A deep dive into neumorphic design, its strengths, weaknesses, and how I built this portfolio site with soft UI principles.",
+        tags: ["Design", "Frontend"],
+        url: "/blog/neumorphic-design-trend"
+      }
+    ]
+  },
   products: {
     featured: [
       {
@@ -28,27 +63,7 @@ export default {
           "/doubletext/3.jpg",
         ]
       },
-      // {
-      //   name: "ClimbList",
-      //   medium: "React · Next.js",
-      //   summary: "Construction is now in progress.",
-      //   copy: [
-      //     "Compare and track grades between gyms around the country.",
-      //   ],
-      //   links: {
-      //     color: "#363636",
-      //     primary: {
-      //       name: "Learn more",
-      //       url: "https://climblist.com/"
-      //     }
-      //   },
-      //   images: [
-      //     "/climblist/0.jpg",
-      //     "/climblist/1.jpg",
-      //   ]
-      // }
     ],
-    // Only supports 0-3 at the moment
     minor: [
       {
         name: "Volunteer Portal",
@@ -78,7 +93,6 @@ export default {
   },
   logoSection: {
     title: "As hired by",
-    // Only supports 0-3 at the moment
     logos: [
       {
         src: "/logos/unimelb.svg",
@@ -103,7 +117,7 @@ export default {
       {
         name: "Twitter",
         url: "https://twitter.com/samxstudio",
-        fa: "fab fa-twitter" // Code from: https://fontawesome.com/v5/icons/twitter?s=brands
+        fa: "fab fa-twitter"
       },
       {
         name: "Medium",
